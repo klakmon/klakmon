@@ -1,9 +1,5 @@
 ### Bonjour, je suis Kossi Lakmon 
 
-Analyste quantitatif de risque, spécialisé en **actuariat**,  **finance** et **science des données**.
-
-**Outils** : Python · R · SQL · VBA · Power BI · Excel · Git
-
-📍 Canada
+Actuaire, Msc Finances, Expert en Analyste quantitatif de risque, Science des données & IA
 
 ---
